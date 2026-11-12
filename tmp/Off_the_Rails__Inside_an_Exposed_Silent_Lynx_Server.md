@@ -1,0 +1,3 @@
+[Back](<https://www.cloudsek.com/blog>)# Off the Rails: Inside an Exposed Silent Lynx Server
+
+CloudSEK's investigation into an exposed Silent Lynx server uncovered cyber espionage operations targeting Central Asian governments and critical infrastructure. Findings include compromised Tajik railway networks, thousands of defence-related government documents, intrusion into Uzbekistan's Smart Forestry platform, and phishing lures targeting Turkmenistan. The investigation also revealed DeepSeek-powered AI-assisted reconnaissance, data collection, and evidence cleanup, alongside indicators suggesting a Kazakhstan nexus.November 11, 202611min
